@@ -1,10 +1,15 @@
 ## **Code name: crimestoppers**
 # **Use of Force: Seattle PD**
 Team Member Names
+
 Reyan Haji - reyanh@uw.edu
+
 Connor Applegate - conapple@uw.edu
+
 Vijay Muralidhara - vijaym@uw.edu
+
 Kirstie Baldoza - baldokir@gmail.com
+
 Affiliation
 Info-201: Technical Foundations of Informatics
 The Information School
