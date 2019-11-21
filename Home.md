@@ -1,6 +1,6 @@
 ## **Code name: crimestoppers**
 # **Use of Force: Seattle PD**
-Team Member Names
+Team Member Names:
 
 Reyan Haji - reyanh@uw.edu
 
